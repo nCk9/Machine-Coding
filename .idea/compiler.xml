@@ -9,15 +9,18 @@
         <outputRelativeToContentRoot value="true" />
         <module name="CricketScoreBoard" />
         <module name="ChessEngine" />
-        <module name="ParkingLotEnhanced" />
-        <module name="CoffeeVendingMachine" />
+        <module name="LibraryManagementSystem" />
         <module name="ATMService" />
         <module name="ElevatorManagementSystem" />
         <module name="FileSystemAPI" />
         <module name="Logger" />
+        <module name="LibraryManagementSystemConcise" />
+        <module name="magical-arena" />
+        <module name="ElevatorManagementSystemConcise" />
+        <module name="ParkingLotEnhanced" />
+        <module name="CoffeeVendingMachine" />
         <module name="ParkingLotSystem" />
         <module name="kadaari-stock-exchange" />
-        <module name="magical-arena" />
       </profile>
     </annotationProcessing>
   </component>

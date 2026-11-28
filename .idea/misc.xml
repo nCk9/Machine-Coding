@@ -16,6 +16,9 @@
         <option value="$PROJECT_DIR$/Logger/pom.xml" />
         <option value="$PROJECT_DIR$/FileSystemAPI/pom.xml" />
         <option value="$PROJECT_DIR$/ParkingLotEnhanced/pom.xml" />
+        <option value="$PROJECT_DIR$/LibraryManagementSystem/pom.xml" />
+        <option value="$PROJECT_DIR$/LibraryManagementSystemConcise/pom.xml" />
+        <option value="$PROJECT_DIR$/ElevatorManagementSystemConcise/pom.xml" />
       </list>
     </option>
   </component>
